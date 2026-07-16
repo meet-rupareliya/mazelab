@@ -10,7 +10,7 @@ An interactive maze generator and solver built with HTML, CSS, and JavaScript.
 
 ## How to Run
 
-Simply open `mazelab (1).html` in your browser — no build step required!
+open : https://mazelab-1.vercel.app/
 
 ## Tech Stack
 
